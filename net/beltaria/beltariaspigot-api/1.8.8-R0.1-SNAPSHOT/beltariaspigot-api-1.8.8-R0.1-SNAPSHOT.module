@@ -266,11 +266,11 @@
         {
           "name": "beltariaspigot-api-1.8.8-R0.1-SNAPSHOT-sources.jar",
           "url": "beltariaspigot-api-1.8.8-R0.1-SNAPSHOT-sources.jar",
-          "size": 752812,
-          "sha512": "059f7e7e8cfd5ec58015ba306f95913af154771f1c6bec4b42052e5fc9ced17afd82319dfcbde00141da9b5cc360af064beaf547a18ccd617ec8179d11689986",
-          "sha256": "287b10abbb6eefa8fb77851ea8e08cc0a1f981bd42840fb3d3429d0a4855033b",
-          "sha1": "44cf9532ea423b641e007313b9d630590171cfeb",
-          "md5": "fa76bfa2ceb3bb8b03f0a9501a871ebf"
+          "size": 753037,
+          "sha512": "7ccae0f96d88dd3e5d3179c80ad5395d373df7180ed0e993b06d4ef1818af10019a98f9ed404c8deb6b3f18b1e3393a28e80734b7a3bea3a36d71be896ce8dcb",
+          "sha256": "f62da263245c5f4e9a58346927aadc9bb827c8fdf966a11b3c94f94633c4106c",
+          "sha1": "f692915ed0653c250088943eca657618f634ee68",
+          "md5": "8bb424d5fcbcc139d363d722acafb7b8"
         }
       ]
     },
@@ -286,11 +286,11 @@
         {
           "name": "beltariaspigot-api-1.8.8-R0.1-SNAPSHOT-javadoc.jar",
           "url": "beltariaspigot-api-1.8.8-R0.1-SNAPSHOT-javadoc.jar",
-          "size": 8131576,
-          "sha512": "5f3b66aac5fba1f4b14f75bd226cc9763d228c5f22498bc4bbe404bb091ed2add7d7ec0a81abcab8e3bd5351336a04fb69bdfa24e2394cb1d78f28cd970b74b9",
-          "sha256": "fa620375ca327925e1d71c7fc7616a780d0c334031ea6d22b13a2bec9e7a3466",
-          "sha1": "a370299d046c59baf9750f05e307f14f821ae00c",
-          "md5": "1b411e9a6befa07cef9ea26c64f67a71"
+          "size": 8131854,
+          "sha512": "48398fefa69f550c26e05e91d249789164bc26a6f429292d5663f13b90d07fe25733c924c9175da02eafb495b72d2c5b0282bbcbdab2e6d7a148c0072ebb417e",
+          "sha256": "164bca68dfcc918ae4bec2f8192286b55f1fea7f650b31cae481b80d99d8c3c8",
+          "sha1": "4c250c11c437b4937b1d346d149d121ae0eb0eab",
+          "md5": "ee220d79ac848cbd0ea4d179f79d2e37"
         }
       ]
     }
